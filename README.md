@@ -65,7 +65,7 @@ FastAPI crypto service with:
 
 ## 📫 Connect With Me
 
-- **LinkedIn:** [linkedin.com/in/anandh-krishna-sj](https://www.linkedin.com/in/anandh-krishna-sj-924947220)  
+- **LinkedIn:** [linkedin.com/in/anandh-krishna-sj](https://www.linkedin.com/in/anandhkrishnasj?utm_source=share_via&utm_content=profile&utm_medium=member_android )  
 - **Email:** anandhkrishna867@gmail.com  
 
 ---
